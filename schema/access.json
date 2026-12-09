@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "mijnhost-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.mijnhost-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

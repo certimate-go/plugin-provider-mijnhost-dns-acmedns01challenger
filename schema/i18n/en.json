@@ -1,0 +1,6 @@
+{
+  "plugin.mijnhost-dns.name": "mijn.host",
+  "plugin.mijnhost-dns.description": "ACME DNS-01 via mijn.host.",
+  "plugin.mijnhost-dns.access.apiKey": "The API key",
+  "plugin.mijnhost-dns.config.httpTimeout": "API request timeout in seconds"
+}

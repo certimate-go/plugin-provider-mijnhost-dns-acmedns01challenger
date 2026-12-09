@@ -1,0 +1,6 @@
+{
+  "plugin.mijnhost-dns.name": "mijn.host",
+  "plugin.mijnhost-dns.description": "通过 mijn.host 完成 ACME DNS-01 验证。",
+  "plugin.mijnhost-dns.access.apiKey": "API 密钥",
+  "plugin.mijnhost-dns.config.httpTimeout": "HTTP 超时"
+}
